@@ -1,5 +1,5 @@
 {
-  "name": "obsidian-mcp-server",
+  "name": "@indiegeeker/obsidian-mcp-server",
   "version": "0.1.0",
   "description": "Model Context Protocol server for Obsidian",
   "main": "dist/index.js",

@@ -24,7 +24,9 @@
 
 ### Installation
 ```bash
-pnpm install -g obsidian-mcp-server
+npm install -g @indiegeeker/obsidian-mcp-server
+# or
+pnpm install -g @indiegeeker/obsidian-mcp-server
 ```
 
 ### Configuration
@@ -119,7 +121,7 @@ For detailed information about the metadata features, see [docs/ai/metadata-feat
 ## 🛠️ Development
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/obsidian-mcp-server.git
+git clone https://github.com/indiegeeker/obsidian-mcp-server.git
 
 # Install dependencies
 pnpm install

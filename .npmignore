@@ -1,0 +1,25 @@
+# Source files (only publish compiled dist)
+src/
+*.ts
+!*.d.ts
+tsconfig.json
+
+# Development and test files
+test-metadata.js
+.claude/
+*.md
+!README.md
+
+# Git files
+.git/
+.gitignore
+
+# System files
+.DS_Store
+*.log
+
+# Dependencies (users will install themselves)
+node_modules/
+
+# Build artifacts
+*.tsbuildinfo
