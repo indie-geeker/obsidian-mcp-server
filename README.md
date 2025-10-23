@@ -2,7 +2,7 @@
  * @Author: indiegeeker indiegeeker@gmail.com
  * @Date: 2025-10-23 12:00:43
  * @LastEditors: indiegeeker indiegeeker@gmail.com
- * @LastEditTime: 2025-10-23 12:00:47
+ * @LastEditTime: 2025-10-23 17:02:13
  * @Description: 
 -->
 # obsidian-mcp-server
@@ -114,9 +114,6 @@ List notes sorted by various criteria.
 - `includeMetadata` (optional): Include size and timestamps (default: true)
 - `limit` (optional): Maximum number of notes to return
 
-## 📚 Documentation
-
-For detailed information about the metadata features, see [docs/ai/metadata-features.md](docs/ai/metadata-features.md).
 
 ## 🛠️ Development
 ```bash
